@@ -1,9 +1,47 @@
 body{
     padding: 0;
     margin: 0;
+  font-family: "Roboto", sans-serif;
+}
+.flex-container{
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+}
+.flex-end{
+    justify-content: space-around;
+    
+}
+menu,
+ul {
+  display: flex;
+  list-style: none;
+  padding: 0;
+}
+menu li{
+    margin-right: 15px;
+}
+menu li:last-child{
+    margin-right: 0;
+}
+.columns{}
+.dark-acc{
+    background-color: #1f2937;
+}
+.menu a,
+.text-white{
+    color: #fff;
+}
+.pad-sm{
+    padding: 15px 0 15px 0;
+}
+
+footer p{
+    margin-bottom: 0;
+    margin-top: 0;
 }
 footer{
     width: 100%;
     text-align: center;
-    background-color: red;
 }

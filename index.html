@@ -4,15 +4,32 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Roboto:ital,wght@0,100..900;1,100..900&display=swap" rel="stylesheet">
+
     <title>Document</title>
 </head>
 <body>
-    <header>
-        <div class="logo"></div><nav></nav>
+    <header class="dark-acc text-white ">
+        <div class="columns flex-container flex-end">
+            <div class="logo">
+            logo
+            </div>
+            <nav class="menu">
+                <menu>
+                    <li><a href="#">header link one</a></li>
+                    <li><a href="#">header link two</a></li>
+                    <li><a href="#">header link three</a></li>
+                </menu>
+                
+            </nav>
+        </div>
+        
 
     </header>
     <main>
-        <div class="message-one">
+        <div class="message-one flex-container">
             <h3>Some random information</h3>
             <div class="columns four">
                 <div class="round column">
@@ -20,13 +37,47 @@
                         <figcaption>This is some weird text</figcaption>
                     </figure>
                 </div>
-                <div class="round column"></div>
-                <div class="round column"></div>
-                <div class="round column"></div>
+                <div class="round column">
+                     <figure>
+                        <figcaption>This is some weird text</figcaption>
+                    </figure>
+                </div>
+                <div class="round column">
+                     <figure>
+                        <figcaption>This is some weird text</figcaption>
+                    </figure>
+                </div>
+                <div class="round column">
+                     <figure>
+                        <figcaption>This is some weird text</figcaption>
+                    </figure>
+                </div>
+            </div>
+        </div>
+        <div class="message-two flex-container">
+            <blockquote>
+                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt erat in felis dictum mollis. Etiam mattis nunc dolor, eget tristique leo dapibus non. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Ut placerat tortor vitae feugiat laoreet. In volutpat tristique magna. Nunc molestie malesuada leo, ac ullamcorper dui efficitur ut. In varius neque in auctor congue. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nullam sollicitudin, nisl a posuere egestas, ante lorem accumsan augue, id iaculis turpis est non lacus. Aliquam lacinia eros et leo consequat molestie. Phasellus sed mi elit. Proin in neque mauris. Aliquam blandit justo in dapibus luctus. Quisque dui sapien, lobortis scelerisque bibendum eu, ornare a neque. Maecenas eu viverra risus, a gravida purus. 
+            </blockquote>
+            <p>
+                - Random dude <cite>Lorem Ipsum</cite>
+            </p>
+        </div>
+        <div class="call-to-action flex-container">
+            <div class="message">
+                <div class="columns two">
+                    <div class="column two-thirds">
+
+                    </div>
+                    <div class="column one-third">
+                        <button>Signup</button>
+                    </div>
+
+                </div>
+                
             </div>
         </div>
     </main>
-    <footer>
+    <footer class="dark-acc text-white pad-sm">
         <div>
             <p>Copyright © The Odin Project 2021</p>
         </div>
