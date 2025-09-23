@@ -12,11 +12,11 @@
 </head>
 <body>
     <header class="dark-acc text-white ">
-        <div class="columns flex-container flex-end">
-            <div class="logo">
+        <div class="container flex-container">
+            <div class="align-start">
             logo
             </div>
-            <nav class="menu">
+            <nav class="menu align-end">
                 <menu>
                     <li><a href="#">header link one</a></li>
                     <li><a href="#">header link two</a></li>
@@ -29,47 +29,75 @@
 
     </header>
     <main>
-        <div class="message-one flex-container">
+        <div class="hero dark-acc text-white">
+            <div class="container pad-90">
+               <div class="columns flex-container">
+                    <div class="column-50">
+                        <h1>This website is awesome</h1>
+                        <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt erat in felis dictum mollis.</p>
+                        <button class="btn-blue btn-small radius">Sign up</button>
+                    </div>
+                    <div class="column-50">
+                        <figure class="post-box">
+                            <img src="images/img-1.webp" alt="" >
+                            <figcaption>this is a placeholder for an image</figcaption>
+                        </figure>
+                    </div>
+               </div>
+            </div>
+            
+        </div>
+        <div class="message-one container pad-90">
             <h3>Some random information</h3>
-            <div class="columns four">
-                <div class="round column">
+            <div class="columns four  flex-container space-between indent">
+                <div class="round column ">
                     <figure>
+                        <img src="images/img-1.webp" alt="">
+                        <figcaption>This is some weird text</figcaption>
+                    </figure>
+                </div>
+                <div class="round column">
+                     <figure class="">
+                        <img src="images/img-1.webp" alt="">
                         <figcaption>This is some weird text</figcaption>
                     </figure>
                 </div>
                 <div class="round column">
                      <figure>
+                        <img src="images/img-1.webp" alt="">
                         <figcaption>This is some weird text</figcaption>
                     </figure>
                 </div>
                 <div class="round column">
                      <figure>
-                        <figcaption>This is some weird text</figcaption>
-                    </figure>
-                </div>
-                <div class="round column">
-                     <figure>
+                        <img src="images/img-1.webp" alt="">
                         <figcaption>This is some weird text</figcaption>
                     </figure>
                 </div>
             </div>
         </div>
-        <div class="message-two flex-container">
-            <blockquote>
-                Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt erat in felis dictum mollis. Etiam mattis nunc dolor, eget tristique leo dapibus non. Vestibulum ante ipsum primis in faucibus orci luctus et ultrices posuere cubilia curae; Ut placerat tortor vitae feugiat laoreet. In volutpat tristique magna. Nunc molestie malesuada leo, ac ullamcorper dui efficitur ut. In varius neque in auctor congue. Class aptent taciti sociosqu ad litora torquent per conubia nostra, per inceptos himenaeos. Nullam sollicitudin, nisl a posuere egestas, ante lorem accumsan augue, id iaculis turpis est non lacus. Aliquam lacinia eros et leo consequat molestie. Phasellus sed mi elit. Proin in neque mauris. Aliquam blandit justo in dapibus luctus. Quisque dui sapien, lobortis scelerisque bibendum eu, ornare a neque. Maecenas eu viverra risus, a gravida purus. 
-            </blockquote>
-            <p>
-                - Random dude <cite>Lorem Ipsum</cite>
-            </p>
+        <div class="message-two bg-grey  flex-container">
+            <div class="container pad-90 ">
+                <div class="indent">
+                    <blockquote class="pm-0">
+                        Lorem ipsum dolor sit amet, consectetur adipiscing elit. Suspendisse tincidunt erat in felis dictum mollis. Etiam mattis nunc dolor, eget tristique leo dapibus non.  
+                    </blockquote>
+                    <p>
+                        - Random dude <cite>Lorem Ipsum</cite>
+                    </p>
+                </div>
+                
+            </div>
         </div>
-        <div class="call-to-action flex-container">
-            <div class="message">
-                <div class="columns two">
+        <div class=" pad-90">
+            <div class=" container">
+                <div class="columns two indent  bg-cta message radius text-white flex-container ">
                     <div class="column two-thirds">
-
+                        <h3>Call to action it's time!</h3>
+                        <p>Sign up for our products by clicking that button right over there</p>
                     </div>
                     <div class="column one-third">
-                        <button>Signup</button>
+                        <button class="btn-blue btn-small outline radius">Signup</button>
                     </div>
 
                 </div>
@@ -78,7 +106,7 @@
         </div>
     </main>
     <footer class="dark-acc text-white pad-sm">
-        <div>
+        <div class="container">
             <p>Copyright © The Odin Project 2021</p>
         </div>
     </footer>

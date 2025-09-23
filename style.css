@@ -3,15 +3,42 @@ body{
     margin: 0;
   font-family: "Roboto", sans-serif;
 }
+h1,p{
+    padding-top: 0;
+    margin-top: 0;
+}
+
 .flex-container{
     display: flex;
-    justify-content: center;
+    justify-content: space-between;
     align-items: center;
-
+    gap: 30px;
+}
+.container{
+    width: 1280px;
+    margin: 0 auto;
+}
+.column-50{
+    width: 50%;
+}
+.message{
+    padding: 30px 60px;
 }
 .flex-end{
-    justify-content: space-around;
+    /* justify-content: space-around;  */
+}
+.align-start{
     
+}
+.align-end{
+    align-items: flex-end;
+    display: flex;
+}
+.space-between{
+    justify-content: space-between;
+}
+.message-one h3{
+    text-align: center;
 }
 menu,
 ul {
@@ -29,14 +56,82 @@ menu li:last-child{
 .dark-acc{
     background-color: #1f2937;
 }
+.btn-blue,
 .menu a,
 .text-white{
     color: #fff;
 }
+.pad-90{
+    padding-top: 90px;
+    padding-bottom: 90px;
+}
+.pm-0{
+    padding:0;
+    margin: 0;
+}
 .pad-sm{
     padding: 15px 0 15px 0;
 }
+.bg-grey{
+    background-color: #e5e7eb;
+}
+h3{
+    margin-top:0;
+    padding-top: 0;
+}
 
+blockquote{
+    font-size: 36px;
+    color: #1f2937;
+    font-weight: 300;
+    font-style: italic;
+}
+blockquote + p{
+    font-weight: bold;
+    text-align: right;
+    font-size:16px
+}
+figure{
+    padding: 0;
+    margin: 0;
+    
+}
+.indent{
+    margin-left: 100px;
+    margin-right: 100px;
+}
+
+
+.eq-height{
+    height: 250px;
+}
+figure.post-box{
+    height: 300px;
+    overflow: hidden;
+}
+figure img{
+    width: 100%;
+}
+.radius{
+     border-radius: 3px;
+}
+.round img{
+    border-radius: 15px;
+}
+.bg-cta,
+.btn-blue{
+    background-color: #3882f6; 
+}
+.btn-small{
+    padding: 5px 15px;
+}
+button{
+   
+   border:none;
+}
+.outline{
+    border: 1px solid #fff;
+}
 footer p{
     margin-bottom: 0;
     margin-top: 0;
